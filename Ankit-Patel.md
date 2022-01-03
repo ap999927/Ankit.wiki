@@ -1,0 +1,4 @@
+# Welcome to the Ankit Patel's wiki
+STUDENTS of MCA 
+LEARNING TECHNICAL LANGUAGES
+C,C++, PYTHON,JAVA.
